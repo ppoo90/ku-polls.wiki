@@ -6,4 +6,6 @@ The working web application that allows users to create the poll in free form, a
 
 
 ## Features
-
+1. Users can create the poll and can edit the poll later.
+2. The webpage display a list of the poll questions.
+3. 
